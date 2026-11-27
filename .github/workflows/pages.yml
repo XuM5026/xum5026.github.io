@@ -15,24 +15,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Build indices (Release + compressed Packages)
-        run: |
-          set -e
-          {
-            echo 'Origin: XuM5026'
-            echo 'Label: XuM5026-Repo'
-            echo 'Suite: stable'
-            echo 'Version: 1.0'
-            echo 'Codename: ios'
-            echo 'Architectures: iphoneos-arm iphoneos-arm64'
-            echo 'Components: main'
-            echo 'Description: XuM5026 APT repo'
-          } > Release.debs
-          rm -f Packages.gz Packages.bz2 Packages.xz
-          gzip -9kf Packages
-          bzip2 -9kf Packages
-          xz -9kf Packages
-          ls -l Release.debs Packages Packages.gz
+      - name: Link Release
+        run: cp Release.debs Release
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
