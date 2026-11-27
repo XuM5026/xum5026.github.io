@@ -1,2 +1,2 @@
-Package prefix convention: com.XuM5026.<suffix>
-Case-sensitive. Never lowercase. Every package must use this prefix.
+Package prefix convention: com.XuM5026.45977128 — every package starts with exactly this id, or appends a sub-name after the number.
+Case-sensitive. Never lowercase.
