@@ -20,7 +20,7 @@ jobs:
           set -e
           cd "$GITHUB_WORKSPACE"
           rm -f Packages.gz Packages.bz2 Packages.xz Release
-          { printf 'Origin: XuM5026\nLabel: XuM5026 s Repo\nSuite: stable\nVersion: 1.0\nCodename: ios\nArchitectures: iphoneos-arm iphoneos-arm64\nComponents: main\nDescription: XuM5026 s APT repo\n'; } > Release
+          { printf 'Origin: XuM5026\nLabel: XuM5026's Repo\nSuite: stable\nVersion: 1.0\nCodename: ios\nArchitectures: iphoneos-arm iphoneos-arm64\nComponents: main\nDescription: XuM5026's APT repo\n'; } > Release
           gzip -9kf Packages; bzip2 -9kf Packages; xz -9kf Packages 2>/dev/null || true
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
