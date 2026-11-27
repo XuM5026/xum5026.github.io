@@ -1,0 +1,2 @@
+Package prefix convention: com.XuM5026.<suffix>
+Case-sensitive. Never lowercase. Every package must use this prefix.
