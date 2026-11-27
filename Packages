@@ -1,4 +1,4 @@
-Package: com.xum5026.hellorepo
+Package: com.XuM5026.45977128
 Name: Hello Repo
 Version: 0.0.1
 Architecture: iphoneos-arm64
@@ -7,7 +7,6 @@ Maintainer: XuM5026 <175396755+XuM5026@users.noreply.github.com>
 Author: XuM5026
 Section: Tweaks
 Depends: mobilesubstrate
-Filename: ./debs/com.xum5026.hellorepo_0.0.1_iphoneos-arm64.deb
+Filename: ./debs/com.XuM5026.45977128_0.0.1_iphoneos-arm64.deb
 Size: 724
-MD5sum: 418d7860610535bcead25a5e78222ffa
-
+MD5sum: 3015ce64a7aa34d7cff1af4eeb972ed4
