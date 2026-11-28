@@ -10,3 +10,15 @@ Depends: mobilesubstrate
 Filename: ./debs/com.XuM5026.45977128_0.0.1_iphoneos-arm64.deb
 Size: 724
 MD5sum: 3015ce64a7aa34d7cff1af4eeb972ed4
+Package: com.XuM5026.CC26
+Name: CC26 FIX A9-A11
+Version: 1.0.0
+Description: This version adds support  for A9-A11 Dopamine ROOTHIDE devices And  the logout function of the power menu  has been added.
+ Maintained based on Lionel CC26.
+Maintainer: XuM
+Author: XuM45977128
+Section: Tweaks
+Architecture: iphoneos-arm64e
+Filename: ./debs/com.XuM5026.CC26_1.0.0_iphoneos-arm64e.deb
+Size: 18468
+MD5sum: b0b5aa4b988c4c1cb9b36f3faed9acd1
