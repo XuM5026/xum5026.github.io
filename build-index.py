@@ -1,7 +1,7 @@
 import os, hashlib, subprocess
 
 ROOT = 'debs'
-PREFIX = os.environ.get('XPREFIX', 'com.XuM5026.45977128')
+PREFIX = os.environ.get('XPREFIX', 'com.XuM5026.')
 
 best = {}
 for dirpath, _, files in os.walk(ROOT):

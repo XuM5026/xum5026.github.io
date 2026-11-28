@@ -4,6 +4,6 @@
 #             (exactly that, or that + a suffix such as .dyyyip). Case-sensitive.
 set -e
 cd "$(dirname "$0")"
-export XPREFIX="com.XuM5026.45977128"
+export XPREFIX="com.XuM5026."
 python3 /var/minis/workspace/debs-src/build-index.py
 sh gen-release.sh

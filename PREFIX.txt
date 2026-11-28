@@ -1,2 +1,3 @@
-Package prefix convention: com.XuM5026.45977128 — every package starts with exactly this id, or appends a sub-name after the number.
-Case-sensitive. Never lowercase.
+Package id format: com.XuM5026.<tweak name>
+Example: com.XuM5026.CC26  |  com.XuM5026.45977128
+Case-sensitive. Every package must start with com.XuM5026.
