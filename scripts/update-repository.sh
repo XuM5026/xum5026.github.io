@@ -48,9 +48,11 @@ awk '
   }
 ' "$work_dir/Packages"
 
+gzip -9 -c "$work_dir/Packages" > "$work_dir/Packages.gz"
+bzip2 -9 -c "$work_dir/Packages" > "$work_dir/Packages.bz2"
 xz -9e -c "$work_dir/Packages" > "$work_dir/Packages.xz"
 mkdir -p "$work_dir/indexes"
-cp "$work_dir/Packages" "$work_dir/Packages.xz" "$work_dir/indexes/"
+cp "$work_dir/Packages" "$work_dir/Packages.gz" "$work_dir/Packages.bz2" "$work_dir/Packages.xz" "$work_dir/indexes/"
 
 # Release is written beside the indexes, never among them, so it does
 # not hash itself.
@@ -59,7 +61,7 @@ apt-ftparchive \
   -o APT::FTPArchive::Release::Label="XuN5026" \
   -o APT::FTPArchive::Release::Suite="stable" \
   -o APT::FTPArchive::Release::Version="1.0" \
-  -o APT::FTPArchive::Release::Codename="$name" \
+  -o APT::FTPArchive::Release::Codename="ios" \
   -o APT::FTPArchive::Release::Architectures="iphoneos-arm iphoneos-arm64 iphoneos-arm64e" \
   -o APT::FTPArchive::Release::Components="main" \
   -o APT::FTPArchive::Release::Description="XuN5026 - APT repo" \
