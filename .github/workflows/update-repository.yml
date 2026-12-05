@@ -10,6 +10,11 @@ on:
       - "depictions/**"
       - "scripts/update-repository.sh"
       - "CydiaIcon.png"
+      - "RepoIcon.png"
+      - "RepoIcon@2x.png"
+      - "RepoIcon@3x.png"
+      - "RepoIcon.webp"
+      - "icon.png"
       - "index.html"
       - "sileo-featured.json"
   workflow_dispatch:

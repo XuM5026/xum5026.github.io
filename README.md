@@ -1,8 +1,8 @@
-# XuM5026/xum5026.github.io
+# iiAXun5026/iiAXun5026.github.io
 
 An APT source for jailbroken iOS, published with Apelin.
 
-Add `https://xum5026.github.io/` in Irisin.
+Add `https://iiaxun5026.github.io/` in Irisin.
 
 ## How it works
 

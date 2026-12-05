@@ -69,7 +69,7 @@ if ((${#packages[@]} > 0)); then
   mkdir -p "$site_dir/debs"
   cp "${packages[@]}" "$site_dir/debs/"
 fi
-for file in index.html CydiaIcon.png sileo-featured.json; do
+for file in index.html icon.png CydiaIcon.png RepoIcon.png RepoIcon@2x.png RepoIcon@3x.png RepoIcon.webp sileo-featured.json; do
   if [[ -f "$file" ]]; then
     cp "$file" "$site_dir/"
   fi

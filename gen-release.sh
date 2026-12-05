@@ -3,9 +3,9 @@
 # Usage: sh gen-release.sh [Label]
 set -e
 cd "$(dirname "$0")"
-LABEL="${1:-XuM5026-Repo}"
+LABEL="${1:-iiAXun5026-Repo}"
 {
-  echo "Origin: XuM5026"
+  echo "Origin: iiAXun5026"
   echo "Label: $LABEL"
   echo "Suite: stable"
   echo "Version: 1.0"

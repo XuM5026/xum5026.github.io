@@ -1,8 +1,8 @@
-Origin: XuM5026
-Label: XuM5026-Repo
+Origin: iiAXun5026
+Label: iiAXun5026-Repo
 Suite: stable
 Version: 1.0
 Codename: ios
-Architectures: iphoneos-arm iphoneos-arm64
+Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e
 Components: main
-Description: XuM5026-Repo - APT repo
+Description: iiAXun5026-Repo - APT repo
