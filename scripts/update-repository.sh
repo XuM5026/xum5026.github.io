@@ -88,7 +88,7 @@ fi
 if [[ -d depictions ]]; then
   cp -R depictions "$site_dir/depictions"
 fi
-cp "$work_dir/Packages" "$work_dir/Packages.xz" "$work_dir/Release" "$site_dir/"
+cp "$work_dir/Packages" "$work_dir/Packages.gz" "$work_dir/Packages.bz2" "$work_dir/Packages.xz" "$work_dir/Release" "$site_dir/"
 # Pages runs no Jekyll over the site.
 touch "$site_dir/.nojekyll"
 
