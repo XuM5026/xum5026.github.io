@@ -19,14 +19,15 @@ for dirpath, _, files in os.walk(ROOT):
                 k, v = line.split(':', 1)
                 kv[k.strip()] = v.strip()
         pkg = kv.get('Package', '')
+        arch = kv.get('Architecture', '')
         if not pkg.startswith(PREFIX):
             print('WARN: %s in %s does not start with %s' % (pkg, path, PREFIX))
         body = r.stdout.strip()
         body += '\nFilename: ./' + path.replace(os.sep, '/')
         body += '\nSize: %d' % os.path.getsize(path)
         body += '\nMD5sum: ' + hashlib.md5(open(path, 'rb').read()).hexdigest()
-        best[pkg] = body
+        best[(pkg, arch)] = body
 
 with open('Packages', 'w') as fh:
     fh.write('\n'.join(best[k] for k in sorted(best)) + ('\n' if best else ''))
-print('packages:', ', '.join(sorted(best)) if best else '(none)')
+print('packages:', ', '.join(f'{k[0]}({k[1]})' for k in sorted(best)) if best else '(none)')

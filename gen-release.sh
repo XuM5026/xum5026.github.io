@@ -3,14 +3,14 @@
 # Usage: sh gen-release.sh [Label]
 set -e
 cd "$(dirname "$0")"
-LABEL="${1:-iiAXun5026-Repo}"
+LABEL="${1:-XuN5026}"
 {
-  echo "Origin: iiAXun5026"
+  echo "Origin: XuN5026"
   echo "Label: $LABEL"
   echo "Suite: stable"
   echo "Version: 1.0"
   echo "Codename: ios"
-  echo "Architectures: iphoneos-arm iphoneos-arm64"
+  echo "Architectures: iphoneos-arm iphoneos-arm64 iphoneos-arm64e"
   echo "Components: main"
   echo "Description: $LABEL - APT repo"
 } > Release.debs
