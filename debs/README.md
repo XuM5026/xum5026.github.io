@@ -6,13 +6,13 @@ Put one `.deb` per package version here, named
 Each package's control file needs these fields:
 
 ```debcontrol
-Package: com.example.tweak
+Package: com.iiAXun.tweak
 Name: Example Tweak
 Version: 1.0.0
 Architecture: iphoneos-arm64
 Description: A short description.
-Maintainer: Your Name <you@example.com>
-Author: Your Name <you@example.com>
+Maintainer: iiAXun <iiAXun5026@users.noreply.github.com>
+Author: iiAXun
 Section: Tweaks
 ```
 

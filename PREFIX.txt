@@ -1,3 +1,5 @@
-Package id format: com.iiAXun5026.<tweak name>
-Example: com.iiAXun5026.CC26  |  com.XuM5026.45977128
-Case-sensitive. Every new package should start with com.iiAXun5026.
+Package id format: com.iiAXun.<tweak name>
+Example: com.iiAXun.CC26  |  com.iiAXun.45977128
+Author: iiAXun
+Maintainer: iiAXun <iiAXun5026@users.noreply.github.com>
+Case-sensitive. Every package must start with com.iiAXun.
